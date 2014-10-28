@@ -1,0 +1,9 @@
+The following is sample data for the minimal core for simple accounting.  It is based on the following stories:
+
+1. One developer working on a project for a client.
+- in a month, M docked 33.0166 hours working on the XYZ project.
+- his value equation for this project is $100 / hour, with 20% of that going back to ABC Services.
+- at the end of the month, the project lead invoiced the client $3,301.66 for M's work, along with all the work of the other project members.
+- the client paid the invoice a few days later, sending the money to ABC Services.
+- upon ABC Services receiving the funds, M's account has access to the amount.
+
