@@ -15,25 +15,25 @@ Diagram of some of the Economic Events listed in detail below:
 Treatment as software objects, temporarily using the vocabulary from the [valnet model](https://github.com/valnet/valuenetwork/blob/master/docs/core_model.txt). Will be changed to OVN vocab when ready. [Also, this treatment is work-in-process, subject to revision.]
 
 Agents:
-    * M (agent type: person)
-    * S (agent type: person)
-    * C (agent type: person)
-    * XYZ (agent type: organization)
-    * ES (agent type: organization, is context agent)
-    * CB (agent type: organization, is context agent)
-    * E (agent type: organization, is context agent)
-    * LG project? 
+* M (agent type: person)
+* S (agent type: person)
+* C (agent type: person)
+* XYZ (agent type: organization)
+* ES (agent type: organization, is context agent)
+* CB (agent type: organization, is context agent)
+* E (agent type: organization, is context agent)
+* LG project? 
         (We are still thinking about what Project means in this case. 
         Project team? 
         Long-duration customer order?)
 
 Agent Relationships:
-    * XYZ is client of ES
-    * M is member of ES
-    * C is member of ES
-    * S is member of ES
-    * CB is child of E
-    * ES is child of E
+* XYZ is client of ES
+* M is member of ES
+* C is member of ES
+* S is member of ES
+* CB is child of E
+* ES is child of E
 
 Resource Types:
 * Software development (could also be different grades or skills with different rates):
