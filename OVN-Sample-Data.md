@@ -8,3 +8,5 @@ at the end of the month, ES invoiced the client LG $7000 ($3000 for M's work, an
 - The client XYZ paid the invoice a few days later, sending the money to ES.
 upon ES receiving the funds, M's account has access to the amount.
 - During the month, C worked 5 hours as part of ES, managing the client XYZ relationship, billing, etc. (not billable to XYZ).
+
+![Partial diagram of EconomicEvents](https://docs.google.com/drawings/d/1CAB9LoZca_wLulMdqd9KFULAvoF37iaOJj-fcgvCWuA/pub?w=960&h=720)
