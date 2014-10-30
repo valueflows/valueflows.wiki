@@ -6,7 +6,7 @@ Two developers (M and S) working on a project for a client (XYZ) through a netwo
 - During the month, C worked 5 hours as part of ES, managing the client XYZ relationship, billing, etc. (not billable to XYZ).
 - At the end of the month, ES invoiced the client LG $7000 ($3000 for M's work, and $4000 for S’s work).
 - The client XYZ paid the invoice a few days later, sending the money to ES.
-- ES distributes the money according to the value equations agreed upon. Their value equation for this project is $100 / hour, with 20% of that going back to ES.  The 20% is distributed to the client management, to a sister project (CB), and to the ES general overhead fund.
+- ES distributes the money according to the value equations agreed upon. Their value equation for this project is $100 / hour, with 20% of that going back to ES.  The 20% is distributed for the non-billable client management, to a sister project they want to support (CB), and to the ES general overhead fund.
 - Upon distribution, all the individual accounts have access to the amount.
 
 Diagram of some of the Economic Events listed in detail below:
@@ -110,7 +110,7 @@ Economic Events:
     * Resource Type: Money
     * from_agent: ES
     * to_agent: M
-    * resource: M’s virtual account
+    * resource: M’s virtual account (which is increased)
     * context: ES
     * quantity: 2400
     * unit_of_quantity: $
@@ -120,7 +120,7 @@ Economic Events:
     * Resource Type: Money
     * from_agent: ES
     * to_agent: S
-    * resource: S’s virtual account
+    * resource: S’s virtual account (which is increased)
     * context: ES
     * quantity: 3200
     * unit_of_quantity: $
@@ -130,25 +130,26 @@ Economic Events:
     * Resource Type: Money
     * from_agent: ES
     * to_agent: C 
-    * resource: C’s virtual account
+    * resource: C’s virtual account (which is increased)
     * context: ES
     * quantity: 500
     * unit_of_quantity: $
     * exchange: Contribution 3
-* ES distributes  $500 to CB
+* ES distributes $500 to CB
     * Event Type: Distribution
     * Resource Type: Money
     * from_agent: ES
     * to_agent: CB 
-    * resource: CB’s virtual account
+    * resource: CB’s virtual account (which is increased)
     * context: ES
     * quantity: 500
     * unit_of_quantity: $
-* ES distributes  $500 to ES (or maybe just keep it?)
-    * Event Type: Distribution
+* ES disburses $6500 from its account
+    * Event Type: Cash Disbursement
     * Resource Type: Money
     * from_agent: ES
-    * to_agent: ES
+    * to_agent: ES?
+    * resource: ES’s virtual account (which is decreased)
     * context: ES
-    * quantity: 500
+    * quantity: 6500
     * unit_of_quantity: $
