@@ -50,7 +50,7 @@ Diagram of some of the Economic Events listed in detail below:
 
 Economic Events:
 
-1 M works 30 hours
+* M works 30 hours
     * Event Type: Billable Work
     * Resource Type: Software development
     * from_agent: M
@@ -59,7 +59,7 @@ Economic Events:
     * quantity: 30
     * unit_of_quantity: hours
     * exchange: Contribution 1
-2 S works 20 hours
+* S works 20 hours
     * Event Type: Billable Work
     * Resource Type: Software development
     * from_agent: S
@@ -68,7 +68,7 @@ Economic Events:
     * quantity: 20
     * unit_of_quantity: hours
     * exchange: Contribution 2
-3 S works 20 hours
+* S works 20 hours
     * Event Type: Billable Work
     * Resource Type: Software development
     * from_agent: S
@@ -77,7 +77,7 @@ Economic Events:
     * quantity: 20
     * unit_of_quantity: hours
     * exchange: Contribution 2
-4 C works 5 hours
+* C works 5 hours
     * Event Type: Work
     * Resource Type: Brokerage Service
     * from_agent: C
@@ -86,7 +86,7 @@ Economic Events:
     * quantity: 5
     * unit_of_quantity: hours
     * exchange: Contribution 3
-5 ES delivers 70 hours work to XYZ ( basically invoices this)
+* ES delivers 70 hours work to XYZ ( basically invoices this)
     * Event Type: Delivery
     * Resource Type: Software development
     * from_agent: ES
@@ -95,7 +95,7 @@ Economic Events:
     * quantity: 70
     * unit_of_quantity: hours
     * exchange: Sale 1
-6 XYZ pays ES $7000
+* XYZ pays ES $7000
     * Event Type: Cash Receipt
     * Resource Type: Money
     * from_agent: XYZ
@@ -104,7 +104,7 @@ Economic Events:
     * quantity: 7000
     * unit_of_quantity: $
     * exchange: Sale 1
-7 ES distributes $2400 to M
+* ES distributes $2400 to M
     * Event Type: Distribution
     * Resource Type: Money
     * from_agent: ES
@@ -114,7 +114,7 @@ Economic Events:
     * quantity: 2400
     * unit_of_quantity: $
     * exchange: Contribution 1
-8 ES distributes $3200 to S
+* ES distributes $3200 to S
     * Event Type: Distribution
     * Resource Type: Money
     * from_agent: ES
@@ -124,7 +124,7 @@ Economic Events:
     * quantity: 3200
     * unit_of_quantity: $
     * exchange: Contribution 2
-9 ES distributes $400 to C
+* ES distributes $400 to C
     * Event Type: Distribution
     * Resource Type: Money
     * from_agent: ES
@@ -134,7 +134,7 @@ Economic Events:
     * quantity: 500
     * unit_of_quantity: $
     * exchange: Contribution 3
-0 ES distributes  $500 to CB
+* ES distributes  $500 to CB
     * Event Type: Distribution
     * Resource Type: Money
     * from_agent: ES
@@ -143,7 +143,7 @@ Economic Events:
     * context: ES
     * quantity: 500
     * unit_of_quantity: $
-1 ES distributes  $500 to ES (or maybe just keep it?)
+* ES distributes  $500 to ES (or maybe just keep it?)
     * Event Type: Distribution
     * Resource Type: Money
     * from_agent: ES
