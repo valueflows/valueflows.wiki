@@ -9,4 +9,105 @@ at the end of the month, ES invoiced the client LG $7000 ($3000 for M's work, an
 upon ES receiving the funds, M's account has access to the amount.
 - During the month, C worked 5 hours as part of ES, managing the client XYZ relationship, billing, etc. (not billable to XYZ).
 
+Diagram of some of the Economic Events listed in detail below:
 ![Partial diagram of EconomicEvents](https://docs.google.com/drawings/d/1CAB9LoZca_wLulMdqd9KFULAvoF37iaOJj-fcgvCWuA/pub?w=960&h=720)
+
+Economic Events:
+
+* M works 30 hours
+** Event Type: Billable Work
+Resource Type: Software development
+from_agent: M
+to_agent: ES 
+context: LG project (or ES)
+quantity: 30
+unit_of_quantity: hours
+exchange: Contribution 1 [currently we don’t instantiate these as exchanges, they are part of processes - but this is much simpler, could be useful as an exchange?]
+S works 20 hours
+Event Type: Billable Work
+Resource Type: Software development
+from_agent: S
+to_agent: ES 
+context: LG project (or ES)
+quantity: 20
+unit_of_quantity: hours
+exchange: Contribution 2
+S works 20 hours
+Event Type: Billable Work
+Resource Type: Software development
+from_agent: S
+to_agent: ES 
+context: LG project (or ES)
+quantity: 20
+unit_of_quantity: hours
+exchange: Contribution 2
+C works 5 hours
+Event Type: Work
+Resource Type: Brokerage Service
+from_agent: C
+to_agent: ES 
+context: LG project (or ES)
+quantity: 5
+unit_of_quantity: hours
+exchange: Contribution 3
+ES delivers 70 hours work to XYZ ( basically invoices this)
+Event Type: Delivery
+Resource Type: Software development
+from_agent: ES
+to_agent: XYZ
+context: LG project (or ES)
+quantity: 70
+unit_of_quantity: hours
+exchange: Sale 1
+XYZ pays ES $7000
+Event Type: Cash Receipt
+Resource Type: Money
+from_agent: XYZ
+to_agent: ES 
+context: ES
+quantity: 7000
+unit_of_quantity: $
+exchange: Sale 1
+ES distributes $2400 to M
+Event Type: Distribution
+Resource Type: Money
+from_agent: ES
+to_agent: M (resource: M’s money account)
+context: ES
+quantity: 2400
+unit_of_quantity: $
+exchange: Contribution 1
+ES distributes $3200 to S
+Event Type: Distribution
+Resource Type: Money
+from_agent: ES
+to_agent: S (resource: S’s money account)
+context: ES
+quantity: 3200
+unit_of_quantity: $
+exchange: Contribution 2
+ES distributes $400 to C
+Event Type: Distribution
+Resource Type: Money
+from_agent: ES
+to_agent: C (resource: C’s money account)
+context: ES
+quantity: 500
+unit_of_quantity: $
+exchange: Contribution 3
+ES distributes  $500 to CB
+Event Type: Distribution
+Resource Type: Money
+from_agent: ES
+to_agent: CB (resource: CB’s money account)
+context: ES
+quantity: 500
+unit_of_quantity: $
+ES distributes  $500 to ES (or maybe just keep it?)
+Event Type: Distribution
+Resource Type: Money
+from_agent: ES
+to_agent: ES
+context: ES
+quantity: 500
+unit_of_quantity: $
