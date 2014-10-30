@@ -15,8 +15,8 @@ Diagram of some of the Economic Events listed in detail below:
 Economic Events:
 
 * M works 30 hours
-** Event Type: Billable Work
-Resource Type: Software development
+    * Event Type: Billable Work
+    * Resource Type: Software development
 from_agent: M
 to_agent: ES 
 context: LG project (or ES)
