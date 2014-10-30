@@ -12,9 +12,45 @@ upon ES receiving the funds, M's account has access to the amount.
 Diagram of some of the Economic Events listed in detail below:
 ![Partial diagram of EconomicEvents](https://docs.google.com/drawings/d/1CAB9LoZca_wLulMdqd9KFULAvoF37iaOJj-fcgvCWuA/pub?w=960&h=720)
 
+* Agents:
+    * M (agent type: person)
+    * S (agent type: person)
+    * C (agent type: person)
+    * XYZ (agent type: organization)
+    * ES (agent type: organization, is context agent)
+    * CB (agent type: organization, is context agent)
+    * E (agent type: organization, is context agent)
+    * LG project? 
+        (We are still thinking about what Project means in this case. 
+        Project team? 
+        Long-duration customer order?)
+
+* Relationships:
+    * XYZ is client of ES
+    * M is member of ES
+    * C is member of ES
+    * S is member of ES
+    * CB is child of ES
+
+
+* Resource Types:
+    * Software development (could also be different grades or skills with different rates):
+    * unit: hours
+    * value_per_unit: 100
+    * unit_of_value: $
+* or AgentResourceType (where different people have different rates for the same skills):
+    * agent: M
+    * resource_type: Software development
+    * value_per_unit: 100
+* Money
+    * unit: $
+* Brokerage service (includes getting gigs, assembling the consultants, getting them approved by the client, managing the client relationship, billing, distributing the payments, etc.
+    * unit: hours
+
+
 Economic Events:
 
-* M works 30 hours
+1 M works 30 hours
     * Event Type: Billable Work
     * Resource Type: Software development
     * from_agent: M
@@ -23,7 +59,7 @@ Economic Events:
     * quantity: 30
     * unit_of_quantity: hours
     * exchange: Contribution 1
-* S works 20 hours
+2 S works 20 hours
     * Event Type: Billable Work
     * Resource Type: Software development
     * from_agent: S
@@ -32,7 +68,7 @@ Economic Events:
     * quantity: 20
     * unit_of_quantity: hours
     * exchange: Contribution 2
-* S works 20 hours
+3 S works 20 hours
     * Event Type: Billable Work
     * Resource Type: Software development
     * from_agent: S
@@ -41,7 +77,7 @@ Economic Events:
     * quantity: 20
     * unit_of_quantity: hours
     * exchange: Contribution 2
-* C works 5 hours
+4 C works 5 hours
     * Event Type: Work
     * Resource Type: Brokerage Service
     * from_agent: C
@@ -50,7 +86,7 @@ Economic Events:
     * quantity: 5
     * unit_of_quantity: hours
     * exchange: Contribution 3
-* ES delivers 70 hours work to XYZ ( basically invoices this)
+5 ES delivers 70 hours work to XYZ ( basically invoices this)
     * Event Type: Delivery
     * Resource Type: Software development
     * from_agent: ES
@@ -59,7 +95,7 @@ Economic Events:
     * quantity: 70
     * unit_of_quantity: hours
     * exchange: Sale 1
-* XYZ pays ES $7000
+6 XYZ pays ES $7000
     * Event Type: Cash Receipt
     * Resource Type: Money
     * from_agent: XYZ
@@ -68,7 +104,7 @@ Economic Events:
     * quantity: 7000
     * unit_of_quantity: $
     * exchange: Sale 1
-* ES distributes $2400 to M
+7 ES distributes $2400 to M
     * Event Type: Distribution
     * Resource Type: Money
     * from_agent: ES
@@ -78,7 +114,7 @@ Economic Events:
     * quantity: 2400
     * unit_of_quantity: $
     * exchange: Contribution 1
-* ES distributes $3200 to S
+8 ES distributes $3200 to S
     * Event Type: Distribution
     * Resource Type: Money
     * from_agent: ES
@@ -88,7 +124,7 @@ Economic Events:
     * quantity: 3200
     * unit_of_quantity: $
     * exchange: Contribution 2
-* ES distributes $400 to C
+9 ES distributes $400 to C
     * Event Type: Distribution
     * Resource Type: Money
     * from_agent: ES
@@ -98,7 +134,7 @@ Economic Events:
     * quantity: 500
     * unit_of_quantity: $
     * exchange: Contribution 3
-* ES distributes  $500 to CB
+0 ES distributes  $500 to CB
     * Event Type: Distribution
     * Resource Type: Money
     * from_agent: ES
@@ -107,7 +143,7 @@ Economic Events:
     * context: ES
     * quantity: 500
     * unit_of_quantity: $
-* ES distributes  $500 to ES (or maybe just keep it?)
+1 ES distributes  $500 to ES (or maybe just keep it?)
     * Event Type: Distribution
     * Resource Type: Money
     * from_agent: ES
