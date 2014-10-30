@@ -2,7 +2,7 @@ The following is sample data for the minimal core for simple accounting.  It is 
 
 Two developers (M and S) working on a project for a client (XYZ) through a network consulting company (ES).
 
-- In a month, M docked 30 hours working on the LG project for XYZ, and S docked 40 hours on the same project
+- In a month, M docked 30 hours working on the LG project for XYZ, and S docked 40 hours on the same project.
 - Their value equation for this project is $100 / hour, with 20% of that going back to ES.
 at the end of the month, ES invoiced the client LG $7000 ($3000 for M's work, and $4000 for S’s work).
 - The client XYZ paid the invoice a few days later, sending the money to ES.
@@ -32,8 +32,8 @@ Treatment as software objects, temporarily using the vocabulary from the [valnet
     * M is member of ES
     * C is member of ES
     * S is member of ES
-    * CB is child of ES
-
+    * CB is child of E
+    * ES is child of E
 
 * Resource Types:
     * Software development (could also be different grades or skills with different rates):
