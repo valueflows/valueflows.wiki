@@ -14,7 +14,7 @@ Diagram of some of the Economic Events listed in detail below:
 
 Treatment as software objects, temporarily using the vocabulary from the [valnet model](https://github.com/valnet/valuenetwork/blob/master/docs/core_model.txt). Will be changed to OVN vocab when ready. [Also, this treatment is work-in-process, subject to revision.]
 
-* Agents:
+Agents:
     * M (agent type: person)
     * S (agent type: person)
     * C (agent type: person)
@@ -27,7 +27,7 @@ Treatment as software objects, temporarily using the vocabulary from the [valnet
         Project team? 
         Long-duration customer order?)
 
-* Relationships:
+Agent Relationships:
     * XYZ is client of ES
     * M is member of ES
     * C is member of ES
@@ -35,8 +35,8 @@ Treatment as software objects, temporarily using the vocabulary from the [valnet
     * CB is child of E
     * ES is child of E
 
-* Resource Types:
-    * Software development (could also be different grades or skills with different rates):
+Resource Types:
+* Software development (could also be different grades or skills with different rates):
     * unit: hours
     * value_per_unit: 100
     * unit_of_value: $
@@ -48,7 +48,6 @@ Treatment as software objects, temporarily using the vocabulary from the [valnet
     * unit: $
 * Brokerage service (includes getting gigs, assembling the consultants, getting them approved by the client, managing the client relationship, billing, distributing the payments, etc.
     * unit: hours
-
 
 Economic Events:
 
