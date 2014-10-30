@@ -148,7 +148,7 @@ Economic Events:
     * Event Type: Cash Disbursement
     * Resource Type: Money
     * from_agent: ES
-    * to_agent: ES?
+    * to_agent: ES
     * resource: ES’s virtual account (which is decreased)
     * context: ES
     * quantity: 6500
