@@ -43,7 +43,7 @@ Resource Types:
 * or AgentResourceType (where different people have different rates for the same skills):
     * agent: M
     * resource_type: Software development
-    * value_per_unit: 100
+    * value_per_unit: 110
 * Money
     * unit: $
 * Brokerage service (includes getting gigs, assembling the consultants, getting them approved by the client, managing the client relationship, billing, distributing the payments, etc.
