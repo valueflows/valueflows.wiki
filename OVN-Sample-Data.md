@@ -25,7 +25,7 @@ Agents:
 * LG project? 
         (We are still thinking about what Project means in this case. 
         Project team? 
-        Long-duration customer order?)
+        Long-duration customer order? Consulting contract?)
 
 Agent Relationships:
 * XYZ is client of ES
