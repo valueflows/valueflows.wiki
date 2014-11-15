@@ -48,33 +48,33 @@ Receiver
 ## Narratives
 
 1. Contracting Work
-    a. CoLab contracts work to a collaborator based on an fixed bid (single sum)
-    b. CoLab contracts work to a collaborator based on an hourly rate
-    c. CoLab contracts work to a partner organization based on a fixed bid
-    d. CoLab contracts work to a collaborator who is a member (based on an hourly rate)
-    e. CoLab agrees to provide a collaborator with Equity in exchange for project work (either hourly or milestone)
+    - CoLab contracts work to a collaborator based on an fixed bid (single sum)
+    - CoLab contracts work to a collaborator based on an hourly rate
+    - CoLab contracts work to a partner organization based on a fixed bid
+    - CoLab contracts work to a collaborator who is a member (based on an hourly rate)
+    - CoLab agrees to provide a collaborator with Equity in exchange for project work (either hourly or milestone)
 
 
 2. Payroll
-    a. CoLab pays a collaborator for all work done on a project in a given period based on hourly reate
-    b. CoLab pays a collaborator for reaching a milestone on a fixed-rate project
+    - CoLab pays a collaborator for all work done on a project in a given period based on hourly reate
+    - CoLab pays a collaborator for reaching a milestone on a fixed-rate project
 
 3. Delivery/Client Projects
-    a. CoLab agrees to provide a deliverable to a client at an hourly rate, and less than or equal to some estimated total cost.
-    b. CoLab agrees to provide a deliverable to a client for some fixed amount.
-    c. CoLab agrees to provide a hourly services to a client for an hourly rate.
-    d. CoLab absorbs a portion of contracting costs in exchange for equity in the receiver's venture.
+    - CoLab agrees to provide a deliverable to a client at an hourly rate, and less than or equal to some estimated total cost.
+    - CoLab agrees to provide a deliverable to a client for some fixed amount.
+    - CoLab agrees to provide a hourly services to a client for an hourly rate.
+    - CoLab absorbs a portion of contracting costs in exchange for equity in the receiver's venture.
 
 4. Incoicing/Payment
-    a. Client pays CoLab for all hours worked in a given period
-    b. CoLab invoices a client for an agreed upon sum upon reaching a milestone
-    c. CoLab invoices a client for all work done since last invoice upon reaching a milestone
-    d. CoLab distributes equity received to all eligible team members based on agreed upon compensation scheme.
+    - Client pays CoLab for all hours worked in a given period
+    - CoLab invoices a client for an agreed upon sum upon reaching a milestone
+    - CoLab invoices a client for all work done since last invoice upon reaching a milestone
+    - CoLab distributes equity received to all eligible team members based on agreed upon compensation scheme.
 
 
 5. CoLab Member Benefits (not directly project related) 
-    a. A Member receives dividend from the cooperative based on Coop annual profits, length of time the member has been a member of the coop, number of hours worked on client projects that year and numer of new business leads contributed to.
-    b. A member receives some portion of equity for projects based on dividened formulas.
+    - A Member receives dividend from the cooperative based on Coop annual profits, length of time the member has been a member of the coop, number of hours worked on client projects that year and numer of new business leads contributed to.
+    - A member receives some portion of equity for projects based on dividened formulas.
 
 
 6. DREAM: CoLab pays a collaborator for work in accordance with the clients' perceived satisfaction.
