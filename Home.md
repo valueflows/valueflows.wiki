@@ -1,3 +1,3 @@
 OVN stands for Open Value Network....
 
-[Sample Data](https://github.com/openvocab/ovn/wiki/OVN-Sample-Data)
+[Enspiral Sample Data](https://github.com/openvocab/ovn/wiki/OVN-Sample-Data)
