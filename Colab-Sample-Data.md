@@ -1,4 +1,4 @@
-_This treatment was created by CoLab. Thanks, CoLab crew! They asked some questions. Some answers were added in [brackets]._ 
+_This treatment was created by CoLab. Thanks, CoLab crew! They asked some questions. One answer added in [brackets]._ 
 
 ## Entities
 
