@@ -1,4 +1,4 @@
-The following is sample data for the minimal core for simple accounting.  It is based on the following stories:
+The following is sample data for the minimal core for simple accounting based on an Enspiral scenario.  It is based on the following stories:
 
 Two developers (M and S) working on a project for a client (XYZ) through a network consulting company (ES).
 
