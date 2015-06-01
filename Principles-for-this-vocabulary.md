@@ -1,3 +1,5 @@
+These principles are about the model behind the vocabulary.
+
 1. The model must enable collaboration between different people in different organizations using different software on different platforms using different human and programming languages.
 2. The model must be able to form global networks which can track the flows of resources (values) forwards and backwards. Or maybe it would be better to say "in any direction", but forwards means in the direction of value creation, and backwards means in the direction of return or compensation. 
 3. Corollary: the model must be able to support value equations that distribute income (rewards) according to peoples' contributions to the creation of the values that generated the income or rewards, regardless of where and when in the network configuration those contributions occurred.
