@@ -14,3 +14,5 @@ These principles are about the model behind the vocabulary.
 * contributors to food network, get 'food baskets' to allocate
 * etc.
 * In other words, a group can choose to introduce various monetary currencies into their flows but can also do all the coordination and accounting without introducing such artifacts.
+
+See also http://discourse.transformap.co/t/principles-for-commoning-transformap-generating-a-global-mapping-commons/518
