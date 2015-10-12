@@ -25,7 +25,7 @@ Note some of these could be separated, but they also affect each other.  Also no
 
 #### separation of concerns
 
-documenting current structure of repositories and which one stays responsible of which concerns
+documenting current structure of repositories and which one stays responsible for which concerns
 
 ## Past
 
