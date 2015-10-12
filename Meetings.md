@@ -23,6 +23,10 @@ Note some of these could be separated, but they also affect each other.  Also no
 * how do we handle relationship types that are already in existing vocabs vs relationship types that are user defined? (and what do we need for pre-defined types of relationship types?) https://github.com/valueflows/agent/issues/38
 * owl:inverseOf (above), also @reverse
 
+#### separation of concerns
+
+documenting current structure of repositories and which one stays responsible of which concerns
+
 ## Past
 
 ### 04-10-2015
