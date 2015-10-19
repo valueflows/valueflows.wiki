@@ -19,6 +19,10 @@ https://github.com/valueflows/valueflows/issues/52
 
 https://github.com/valueflows/agent/issues/38
 
+#### how specific is our relationship? (rdf:Property, vf:relationship, vf:agentRelationship)
+
+https://github.com/valueflows/valueflows/issues/63
+
 #### subclasses of Agent, which to support and which to use existing vocab for
 
 https://github.com/valueflows/agent/issues/51
