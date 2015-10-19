@@ -23,7 +23,7 @@ https://github.com/valueflows/agent/issues/38
 
 https://github.com/valueflows/agent/issues/51
 
-#### do relationships live by themselves, or with an agent, or both? 
+#### formatting relationship jsonld for discovery
 
 https://github.com/valueflows/valueflows/issues/59 https://github.com/valueflows/agent/issues/45 
 
