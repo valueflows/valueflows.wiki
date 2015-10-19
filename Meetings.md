@@ -31,6 +31,10 @@ https://github.com/valueflows/valueflows/issues/59 https://github.com/valueflows
 
 documenting current structure of repositories and which one stays responsible for which concerns
 
+#### round trip
+
+What do we need to do to complete a round trip example that works?  Who should do what?
+
 ## Past
 
 ### 04-10-2015
