@@ -33,7 +33,7 @@ https://github.com/valueflows/agent/issues/51
 
 #### formatting relationship jsonld for discovery
 
-https://github.com/valueflows/valueflows/issues/59 https://github.com/valueflows/agent/issues/45 
+https://github.com/valueflows/valueflows/issues/59  
 
 #### separation of concerns
 
