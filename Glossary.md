@@ -4,7 +4,7 @@
 
 ## Claim
 
-proposed alternative: Debt
+proposed alternative: Debt, Expectation
 
 collisions:
 * http://opencreds.org/specs/source/glossary/#terminology
