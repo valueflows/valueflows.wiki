@@ -8,3 +8,4 @@ Minimal requirements for apps which uses Open Linked Data
 Additional requirements
 
 1. allow changing language: en, es, de, fr, it etc.
+2. provenance - show origin of claims (assertions) when displaying data integrated from multiple sources
