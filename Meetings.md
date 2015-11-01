@@ -12,6 +12,7 @@ discussion: https://github.com/valueflows/valueflows/issues/42
 * Skills [agent#8](https://github.com/valueflows/agent/issues/8) - elf Pavlik plans to meet Lars Zimmermann ([@Lars2i](https://github.com/Lars2i)) and discuss skills as inputs in [IPO tables](http://ipotables.net/). We may map skills relevant to circular economy during upcoming [COP21 related event](https://www.facebook.com/groups/1700795553486892)
 * https://valueflo.ws next steps for website
 * https://w3id.org/valueflows/ next PR
+* When should we consider deciding on what if anything to use of existing vocabs for Agent scope?
 
 ## Past
 
