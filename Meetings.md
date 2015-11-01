@@ -10,6 +10,8 @@ discussion: https://github.com/valueflows/valueflows/issues/42
 * [Minimum Viable App](https://github.com/valueflows/valueflows/wiki/Minimum-Viable-App) - elf Pavlik self assigned to task of writing it during last meeting
 * common very generic property which relates Group and Person [agent#51(issuecomment-150240833)](https://github.com/valueflows/agent/issues/51#issuecomment-150240833) e.g. `vf:Group - vf:groups -> vf:Person`
 * Skills [agent#8](https://github.com/valueflows/agent/issues/8) - elf Pavlik plans to meet Lars Zimmermann ([@Lars2i](https://github.com/Lars2i)) and discuss skills as inputs in [IPO tables](http://ipotables.net/). We may map skills relevant to circular economy during upcoming [COP21 related event](https://www.facebook.com/groups/1700795553486892)
+* https://valueflo.ws next steps for website
+* https://w3id.org/valueflows/ next PR
 
 ## Past
 
