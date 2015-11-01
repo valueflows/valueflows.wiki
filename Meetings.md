@@ -13,6 +13,7 @@ discussion: https://github.com/valueflows/valueflows/issues/42
 * https://valueflo.ws next steps for website
 * https://w3id.org/valueflows/ next PR
 * When should we consider deciding on what if anything to use of existing vocabs for Agent scope?
+* How do we understand idea of *data round trip*?
 
 ## Past
 
