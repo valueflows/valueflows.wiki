@@ -1,6 +1,6 @@
 ## Next
 
-Sunday, Nov. 15, 20:00 UTC
+Sunday, Dec. 6, 20:00 UTC  (to be confirmed)
 
 discussion: https://github.com/valueflows/valueflows/issues/42
 
@@ -10,6 +10,9 @@ discussion: https://github.com/valueflows/valueflows/issues/42
 
 
 ## Past
+
+#### 2015-11-15 
+- Informal chat, no notes or recording
 
 #### 2015-11-01
 - [minutes](https://github.com/valueflows/valueflows/blob/master/minutes/1015-11-02%20minutes)
