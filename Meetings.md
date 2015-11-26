@@ -1,12 +1,18 @@
 ## Next
 
-Sunday, Dec. 6, 20:00 UTC  (to be confirmed)
+Sunday, Dec. 6, 20:00 UTC
 
 discussion: https://github.com/valueflows/valueflows/issues/42
 
 ### Agenda
 
 (anyone can add to the agenda here)
+
+1. How do we relate to the Collaborative Technology Alliance?
+
+2. Understand how we want to think about using existing vocabularies.  
+
+3. Update/demo of Mikey's linked data app??
 
 
 ## Past
