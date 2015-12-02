@@ -12,7 +12,9 @@ discussion: https://github.com/valueflows/valueflows/issues/42
 
 2. Understand how we want to think about using existing vocabularies.  
 
-3. Update/demo of Mikey's linked data app??
+3. Update/demo of Mikey's linked data app?
+
+4. Can we develop more of a roadmap?  (Paul Mackey's suggestion in gitter chat)
 
 
 ## Past
