@@ -24,7 +24,7 @@ discussion: https://github.com/valueflows/valueflows/issues/42
     * [Holodex](https://github.com/open-app/holodex)
     * [Linked Data Browser](https://github.com/valueflows/linked-data-browser)
     * Lynn's [NRP LOD agents](http://nrp.webfactional.com/api/agent-jsonld/) round trips to [Valdev LOD agent query](http://valdev.webfactional.com/api/agent-jsonld-query/) and to LDB
-    * [Personator](https://github.com/holodex/personator)
+    * [Personator](https://github.com/holodex/personator) can round trip to LDB if run thru rawgit (Personator shd add CORS headers)
 
 
 ## Past
