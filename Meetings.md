@@ -16,6 +16,10 @@ discussion: https://github.com/valueflows/valueflows/issues/42
 
 4. Can we develop more of a roadmap?  (Paul Mackey's suggestion in gitter chat)
 
+5. Nail down and document work flow.
+
+6. How to make it easier for people to figure out how to contribute?
+
 
 ## Past
 
