@@ -10,7 +10,7 @@ discussion: https://github.com/valueflows/valueflows/issues/42
 
 1. How do we relate to the Collaborative Technology Alliance?
 
-2. Understand how we want to think about using existing vocabularies.  
+2. Understand how we want to think about using existing vocabularies.  (Actually, this is more like if we want to start getting the agent and relationship vocab out there, what else do we need to do to it?)
 
 3. Update/demo of Mikey's linked data app?
 
