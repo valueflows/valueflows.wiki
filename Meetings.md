@@ -20,6 +20,12 @@ discussion: https://github.com/valueflows/valueflows/issues/42
 
 6. How to make it easier for people to figure out how to contribute?
 
+7. List, explain, and feature our current bits of running code and round trips somewhere prominent, and keep it up to date. For example:
+    * [Holodex](https://github.com/open-app/holodex)
+    * [Linked Data Browser](https://github.com/valueflows/linked-data-browser)
+    * Lynn's [NRP LOD agents](http://nrp.webfactional.com/api/agent-jsonld/) round trip to [Valdev LOD agent query](http://valdev.webfactional.com/api/agent-jsonld-query/)
+    * [Personator](https://github.com/holodex/personator)
+
 
 ## Past
 
