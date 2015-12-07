@@ -1,5 +1,6 @@
 ## Next
 
+Discussion re. the next meeting happens here: https://github.com/valueflows/valueflows/issues/42
 
 
 
