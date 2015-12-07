@@ -1,0 +1,12 @@
+### Running code using the Value Flows vocabularies
+
+Round trip means that one app published some Value Flows Linked Open Data and a different app consumes it.
+
+*Note: we mostly don't do the usual UI-first, we do ugly-first. Get something up and running. Make it work.*
+
+* [Holodex](https://github.com/open-app/holodex) *(this one was done UI-first; it's the only beautiful one; we're not sure why they are hanging out with the rest of us...)*
+* Linked Data Browser: [code](https://github.com/valueflows/linked-data-browser), [demo](http://valueflows.github.io/linked-data-browser/).
+* [NRP LOD agents](http://nrp.webfactional.com/api/agent-jsonld/) round trips to [Valdev LOD agent query](http://valdev.webfactional.com/api/agent-jsonld-query/) and [to LDB](http://valueflows.github.io/linked-data-browser/?viewId=nodeList&focusId=http%3A%2F%2Fnrp.webfactional.com%2Fapi%2Fagent-jsonld%2F)
+* [Personator](https://github.com/holodex/personator) can round trip [to LDB if run thru rawgit to add CORS headers](http://valueflows.github.io/linked-data-browser/?viewId=nodeList&focusId=https%3A%2F%2Frawgit.com%2Fbhaugen%2Fopen-data-self%2Fmaster%2Fdata.json).
+
+Let's do more, gang!
