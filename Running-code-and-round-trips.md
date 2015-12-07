@@ -1,6 +1,6 @@
 ### Running code using the Value Flows vocabularies
 
-Round trip means that one app published some Value Flows Linked Open Data and a different app consumes it.
+Round trip means that one app publishes some Value Flows Linked Open Data and a different app consumes it.
 
 *Note: we mostly don't do the usual UI-first, we do ugly-first. Get something up and running. Make it work.*
 
