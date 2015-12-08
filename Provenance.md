@@ -1,6 +1,6 @@
 ## Provenance
 
-From PROV, listed below: "Provenance is information about entities, activities, and people involved in producing a piece of data or thing, which can be used to form assessments about its quality, reliability or trustworthiness." Provenance traces the history of an artifact, its processes and inputs, their processes and inputs, etc.
+From [PROV](http://www.w3.org/TR/prov-overview/), listed below: "Provenance is information about entities, activities, and people involved in producing a piece of data or thing, which can be used to form assessments about its quality, reliability or trustworthiness." Provenance traces the history of an artifact, its processes and inputs, their processes and inputs, etc.
 
 * Provenance overlaps almost completely with the problems that Value Flows is working on.
 * Provenance models are a lot like Value Flows models.
