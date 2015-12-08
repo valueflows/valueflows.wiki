@@ -8,3 +8,5 @@ The other, possibly more interesting direction, is developing new tools where th
 That was the original idea of the Open Apps Ecosystem. The current examples of this direction are Holodex, Personator, and the Linked Data Browser.
 
 Following this direction, we will need to figure out the sweet spots for component size and shape for Value Flows Open Apps. If we do that well, many people should be able to create variations on any of the components, and they might be able to work together with any of the other variations. (Depending on devils in details...)
+
+## [Provenance](https://github.com/valueflows/valueflows/wiki/Provenance)
