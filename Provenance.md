@@ -22,4 +22,21 @@ The P's are Processes, the Ag's are Agents, The A's are Artifacts (Resources).
 
 Provenance goes backward from the end of a flow, just like [value equations](https://docs.google.com/presentation/d/1aYSwHlz5FASAmFvBE9Z4dfOdHWKJCM5s1VZEGI0Dbn0/edit?usp=sharing).
 
+## Provenance as a business, or provenance + blockchains
 
+https://www.provenance.org/whitepaper
+
+Trying to figure out how to think about this. While they are vague about it, looks like they are building on Ethereum. Which I actually like. I sent an email to ask if they are open source. No response so far; thus so far I doubt it. Most of the blockchain stuff is open source, and most of the serious security stuff is. So if they're not, it's a big downgrade.
+
+I can see how it might work, though. I know you can track the provenance of a single asset (resource) via blockchains. You can read about that [here, about tracking diamonds](http://www.everledger.io/). That was the first credible use of blockchains that I ever saw, except for currency speculation and criminal activity. 
+
+But Provenance promises to track processes with their inputs and outputs, as well as the history of a given resource. They want to attract large corporations. They want to track every economic event with barcode readers, RFID thingies, etc. They want each economic event to be digitally signed. So some agent (presumably a business) will digitally sign the log of a process and its inputs and outputs. And all of that will exist in the Ethereum blockchain.
+
+I think that is all interesting. Even ingenious. Might even work, within some boundaries.
+
+But my questions about that whole scenario include:
+* Doesn't that give you a hard dependency on Ethereum and its singular blockchain?
+* What if the other events in the provenance graphs were digitally signed and logged on some other blockchain?
+* Can we do better with signed Linked Open Data on the open Web?
+
+What do you all think? What am I missing?
