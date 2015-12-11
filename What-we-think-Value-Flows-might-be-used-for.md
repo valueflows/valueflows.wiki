@@ -23,7 +23,7 @@ This would be something completely different. For example,
 * Think of the [Personator](https://github.com/holodex/personator) expanded to become your personal agent.
 * It would interact with other personal agents on the open Web. 
     * They might form groups, which would be instantiated as a different kind of agent on the Web.
-    * Those personal agents and their groups could be visualized by [Holodex](https://github.com/open-app/holodex), but each of the agents and the group would have separate URLs.
+    * Those personal agents and their groups could be visualized by [Holodex](https://github.com/open-app/holodex), but each of the agents and the group would have separate URLs in different domains.
 * They might engage in conversations for action with other agents.
 * Those conversations might result in plans for processes, which would be instantiated as another kind of thing on the web.
     * Each of the agents involved in the process would post events to the process.
