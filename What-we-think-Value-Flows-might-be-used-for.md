@@ -11,9 +11,9 @@ Following this direction, we will need to figure out the sweet spots for compone
 
 ### Two possible patterns of native VF apps:
 
-**Composing systems out of many apps**
+**Composing bigger apps from many smaller apps**
 
-This means assembling a bunch of smaller apps into a bigger app, like a network resource planning or social network platform made out of many components, but presenting themselves to users as a unified system.
+This means assembling a bunch of smaller apps into some kind of whole, like a network resource planning or social network platform made out of many components, but presenting themselves to users as a unified system.
 
 People are doing this now; sometimes called microservices. This is what the [Open Apps Ecosystem](https://docs.google.com/document/d/1lfy9Q2OdssTMPm-mZ23UVDutfsCYhH_z0qz1bpsOfco/edit?usp=sharing) was thinking about.
 
