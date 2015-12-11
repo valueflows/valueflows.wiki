@@ -32,7 +32,7 @@ This would be something completely different. For example,
 
 The [Indie Web](https://indiewebcamp.com/Projects) is sorta going in this direction, but they are mostly focusing on publishing personal blogs and tweet-style messages. [Portable Linked Profiles](https://github.com/hackers4peace/plp-docs) go farther in that direction. 
 
-Email and messaging accounts are probably the personal agents that most people are familiar with. Note the array of extra services that are being added to (for example) Gmail. But all those services live in the Google context, the "your personal agent" context (which would be what the Indie Web and PLP gangs would want.
+Email and messaging accounts are probably the personal agents that most people are familiar with. Note the array of extra services that are being added to (for example) Gmail. But all those services live in the Google context, not the context of "your personal agent" (which would be what the Indie Web and PLP gangs would want.
 
 **One main difference** between a system composed of apps vs a network of interactions between personal agents and other things on the open Web is that the composed system would know you by your user account and login credentials, which would most likely be single-signon. Your personal agent would introduce you to the other agents you interact with. No login, no user account. 
 
