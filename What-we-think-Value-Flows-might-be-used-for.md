@@ -17,7 +17,7 @@ This means assembling a bunch of smaller apps into a bigger app, like a network 
 
 People are doing this now; sometimes called microservices. This is what the [Open Apps Ecosystem](https://docs.google.com/document/d/1lfy9Q2OdssTMPm-mZ23UVDutfsCYhH_z0qz1bpsOfco/edit?usp=sharing) was thinking about.
 
-**Many apps interacting with one another**
+**Networks of apps interacting with one another**
 
 This would be something completely different. For example, 
 * Think of the [Personator](https://github.com/holodex/personator) expanded to become your personal agent.
@@ -34,7 +34,7 @@ The [Indie Web](https://indiewebcamp.com/Projects) is sorta going in this direct
 
 Email and messaging accounts are probably the personal agents that most people are familiar with. Note the array of extra services that are being added to (for example) Gmail. But all those services live in the Google context, the "your personal agent" context (which would be what the Indie Web and PLP gangs would want.
 
-**One main difference** between a system composed of apps and interactions between personal agents and other things on the open Web is that the composed system would know you by your user account and login credentials, which would most likely be single-signon. Your personal agent would introduce you to the other agents you interact with. No login, no user account. 
+**One main difference** between a system composed of apps vs a network of interactions between personal agents and other things on the open Web is that the composed system would know you by your user account and login credentials, which would most likely be single-signon. Your personal agent would introduce you to the other agents you interact with. No login, no user account. 
 
 **Another interesting use case detailed on another page:**
 ## [Provenance](https://github.com/valueflows/valueflows/wiki/Provenance)
