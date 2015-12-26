@@ -2,6 +2,9 @@
 
 Discussion re. the next meeting happens here: https://github.com/valueflows/valueflows/issues/42
 
+Agenda:
+
+1. How to work with separate repos when we need to refer to things already created in another repo (in json-ld or turtle/VOWL work)?
 
 
 ## Past
