@@ -6,6 +6,8 @@ Agenda (anyone can add to it!):
 
 1. How to work with separate repos when we need to refer to things already created in another repo (in json-ld or turtle/VOWL work)?
 
+2. Related possibly, how to keep our work in turtle and json-ld in sync?
+
 
 ## Past
 
