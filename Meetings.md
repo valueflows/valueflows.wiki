@@ -8,6 +8,8 @@ Agenda (anyone can add to it!):
 
 2. Related possibly, how to keep our work in turtle and json-ld in sync?
 
+3. What can we nail down on Agent so that people like Connor can use it soon?
+
 
 ## Past
 
