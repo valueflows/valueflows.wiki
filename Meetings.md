@@ -10,6 +10,12 @@ Agenda (anyone can add to it!):
 
 3. What can we nail down on Agent so that people like Connor can use it soon?
 
+4. Tracking our economic activities, staring with time we work on github issues. Demo of prototype we currently develop in Munich during hackathon hosted by [CO-OPEN](https://github.com/CO-OPEN).
+
+5. Dependency graph for tasks/issues/goals and linking it to dependencies (needs) of people who offer contributing to them. Interesting proprietary webapp to visualize dependencies on tasks - https://casual.pm/
+
+6. Quick chat about https://ipfs.io ?
+
 
 ## Past
 
