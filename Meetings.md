@@ -12,11 +12,13 @@ Agenda (anyone can add to it!):
 
 4. Tracking our economic activities, staring with time we work on github issues. Demo of prototype we currently develop in Munich during hackathon hosted by [CO-OPEN](https://github.com/CO-OPEN).
 
-5. Dependency graph for tasks/issues/goals and linking it to dependencies (needs) of people who offer contributing to them. Interesting proprietary webapp to visualize dependencies on tasks - https://casual.pm/
+5. New issue for each meeting. To have a reference when we track time that we work on writing agenda, participaing in meeting, taking care for minutes etc.
 
-6. Bridging work with https://www.w3.org/community/economy/
+6. Dependency graph for tasks/issues/goals and linking it to dependencies (needs) of people who offer contributing to them. Interesting proprietary webapp to visualize dependencies on tasks - https://casual.pm/
 
-7. Quick chat about https://ipfs.io ?
+7. Bridging work with https://www.w3.org/community/economy/
+
+8. Quick chat about https://ipfs.io ?
 
 
 ## Past
