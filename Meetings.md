@@ -14,7 +14,9 @@ Agenda (anyone can add to it!):
 
 5. Dependency graph for tasks/issues/goals and linking it to dependencies (needs) of people who offer contributing to them. Interesting proprietary webapp to visualize dependencies on tasks - https://casual.pm/
 
-6. Quick chat about https://ipfs.io ?
+6. Bridging work with https://www.w3.org/community/economy/
+
+7. Quick chat about https://ipfs.io ?
 
 
 ## Past
