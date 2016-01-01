@@ -16,6 +16,8 @@ Agenda (anyone can add to it!):
 
 6. Dependency graph for tasks/issues/goals and linking it to dependencies (needs) of people who offer contributing to them. Interesting proprietary webapp to visualize dependencies on tasks - https://casual.pm/
 
+    * Map tasks/issues/goals to VF vocab
+
 7. Bridging work with https://www.w3.org/community/economy/
 
 8. Quick chat about https://ipfs.io ?
