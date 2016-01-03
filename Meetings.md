@@ -2,6 +2,8 @@
 
 Discussion re. the next meeting happens here: https://github.com/valueflows/valueflows/issues/42
 
+Next meeting: 2016/01/17 20:00 UTC
+
 Agenda (anyone can add to it!):
 
 1. How to work with separate repos when we need to refer to things already created in another repo (in json-ld or turtle/VOWL work)?
@@ -9,10 +11,6 @@ Agenda (anyone can add to it!):
 2. Related possibly, how to keep our work in turtle and json-ld in sync?
 
 3. What can we nail down on Agent so that people like Connor can use it soon?
-
-4. Tracking our economic activities, staring with time we work on github issues. Demo of prototype we currently develop in Munich during hackathon hosted by [CO-OPEN](https://github.com/CO-OPEN).
-
-5. New issue for each meeting. To have a reference when we track time that we work on writing agenda, participaing in meeting, taking care for minutes etc.
 
 6. Dependency graph for tasks/issues/goals and linking it to dependencies (needs) of people who offer contributing to them. Interesting proprietary webapp to visualize dependencies on tasks - https://casual.pm/
 
@@ -25,6 +23,10 @@ Agenda (anyone can add to it!):
 
 
 ## Past
+
+### 2016-01-03
+- [minutes](https://github.com/valueflows/valueflows/blob/master/minutes/2016-01-03%20minutes)
+- [recording](https://hangouts.google.com/call/knsuvywk7ztc2sfal2uq5ge3oaa)
 
 #### 2015-12-06
 - [minutes](https://github.com/valueflows/valueflows/blob/master/minutes/2015-12-06-minutes.md)
