@@ -9,13 +9,13 @@ From [PROV](http://www.w3.org/TR/prov-overview/), listed below: "Provenance is i
 
 ## Provenance vocabularies
 
-* [Open Provenance](http://openprovenance.org/)
+* [Open Provenance, OPM](http://openprovenance.org/)
 * [PROV](http://www.w3.org/TR/prov-overview/)
 * [Comparison of different provenance vocabs](http://www.w3.org/2005/Incubator/prov/wiki/Provenance_Vocabulary_Mappings)
 
 ## Similarities to Value Flows
 
-The P's are Processes, the Ag's are Agents, The A's are Artifacts (Resources).
+This is from OPM. The P's are Processes, the Ag's are Agents, The A's are Artifacts (Resources).
 
 ![Provenance graph](http://www.b-me.de/Wordpress/wp-content/uploads/2010/04/ProvenanceGraph.jpg)
 - [source](http://www.b-me.de/?page_id=8)
