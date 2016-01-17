@@ -23,6 +23,7 @@ Discussion re. the next meeting happens here: https://github.com/valueflows/valu
 
 8. Quick chat about https://ipfs.io ?
 
+9. Patchwork
 
 ## Past
 
