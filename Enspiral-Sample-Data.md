@@ -1,12 +1,12 @@
 The following is sample data for the minimal core for simple accounting based on an Enspiral scenario.  It is based on the following stories:
 
-Two developers (M and S) working on a project for a client (XYZ) through a network consulting company (ES).
+Two developers (Alice[A] and Ben[B]) working on a project for a client (Acme) through a network consulting company (Enspiral Services[ES]).
 
-- In a month, M docked 30 hours working on the LG project for XYZ, and S docked 40 hours on the same project.
-- During the month, C worked 5 hours as part of ES, managing the client XYZ relationship, billing, etc. (not billable to XYZ).
-- At the end of the month, ES invoiced the client LG $7000 ($3000 for M's work, and $4000 for S’s work).
-- The client XYZ paid the invoice a few days later, sending the money to ES.
-- ES distributes the money according to the value equations agreed upon. Their value equation for this project is $100 / hour, with 20% of that going back to ES.  The 20% is distributed for the non-billable client management, to a sister project they want to support (CB), and to the ES general overhead fund.
+- In a month, A docked 30 hours working on the LG project for Acme, and B docked 40 hours on the same project.
+- During the month, C worked 5 hours as part of ES, managing the client Acme relationship, billing, etc. (not billable to Acme).
+- At the end of the month, ES invoiced the client Acme $7000 ($3000 for M's work, and $4000 for S’s work).
+- The client Acme paid the invoice a few days later, sending the money to ES.
+- ES distributes the money according to the value equations agreed upon. Their value equation for this project is $100 / hour, with 20% of that going back to ES.  The 20% is distributed for the non-billable client management, to a sister project they want to support (via Cobudget[CB]), and to the ES general overhead fund.
 - Upon distribution, all the individual accounts have access to the amount.
 
 Diagram of some of the Economic Events listed in detail below:
@@ -15,23 +15,23 @@ Diagram of some of the Economic Events listed in detail below:
 **Treatment as software objects**, temporarily using the vocabulary from the [valnet model](https://github.com/valnet/valuenetwork/blob/master/docs/core_model.txt). Will be changed to OVN vocab when ready. [Also, this treatment is work-in-process, subject to revision.]
 
 Agents:
-* M (agent type: person)
-* S (agent type: person)
-* C (agent type: person)
-* XYZ (agent type: organization)
+* A (agent type: person)
+* B (agent type: person)
+* Carol[C] (agent type: person)
+* Acme (agent type: organization)
 * ES (agent type: organization, is context agent)
 * CB (agent type: organization, is context agent)
-* E (agent type: organization, is context agent)
+* Enspiral[E] (agent type: organization, is context agent)
 * LG project? 
         (We are still thinking about what Project means in this case. 
         Project team? 
         Long-duration customer order? Consulting contract?)
 
 Agent Relationships:
-* XYZ is client of ES
-* M is member of ES
+* Acme is client of ES
+* A is member of ES
+* B is member of ES
 * C is member of ES
-* S is member of ES
 * CB is child of E
 * ES is child of E
 
@@ -51,28 +51,28 @@ Resource Types:
 
 Economic Events:
 
-* M works 30 hours
+* A works 30 hours
     * Event Type: Billable Work
     * Resource Type: Software development
-    * from_agent: M
+    * from_agent: A
     * to_agent: ES 
     * context: LG project
     * quantity: 30
     * unit_of_quantity: hours
     * exchange: Contribution 1
-* S works 20 hours
+* B works 20 hours
     * Event Type: Billable Work
     * Resource Type: Software development
-    * from_agent: S
+    * from_agent: B
     * to_agent: ES 
     * context: LG project
     * quantity: 20
     * unit_of_quantity: hours
     * exchange: Contribution 2
-* S works 20 hours
+* B works 20 hours
     * Event Type: Billable Work
     * Resource Type: Software development
-    * from_agent: S
+    * from_agent: B
     * to_agent: ES 
     * context: LG project (or ES)
     * quantity: 20
@@ -87,40 +87,40 @@ Economic Events:
     * quantity: 5
     * unit_of_quantity: hours
     * exchange: Contribution 3
-* ES delivers 70 hours work to XYZ ( basically invoices this)
+* ES delivers 70 hours work to Acme ( basically invoices this)
     * Event Type: Delivery
     * Resource Type: Software development
     * from_agent: ES
-    * to_agent: XYZ
+    * to_agent: Acme
     * context: LG project
     * quantity: 70
     * unit_of_quantity: hours
     * exchange: Sale 1
-* XYZ pays ES $7000
+* Acme pays ES $7000
     * Event Type: Cash Receipt
     * Resource Type: Money
-    * from_agent: XYZ
+    * from_agent: Acme
     * to_agent: ES 
     * context: ES
     * quantity: 7000
     * unit_of_quantity: $
     * exchange: Sale 1
-* ES distributes $2400 to M
+* ES distributes $2400 to A
     * Event Type: Distribution
     * Resource Type: Money
     * from_agent: ES
-    * to_agent: M
-    * resource: M’s virtual account (which is increased)
+    * to_agent: A
+    * resource: A’s virtual account (which is increased)
     * context: ES
     * quantity: 2400
     * unit_of_quantity: $
     * exchange: Contribution 1
-* ES distributes $3200 to S
+* ES distributes $3200 to B
     * Event Type: Distribution
     * Resource Type: Money
     * from_agent: ES
-    * to_agent: S
-    * resource: S’s virtual account (which is increased)
+    * to_agent: B
+    * resource: B’s virtual account (which is increased)
     * context: ES
     * quantity: 3200
     * unit_of_quantity: $
