@@ -25,7 +25,7 @@ Agents:
 * CB (class: Group, is context agent in Enspiral)
 * Enspiral[E] (class: Group, is context agent in Enspiral)
 
-Relationships:
+Agent Relationships:
 * Acme is client of ES
 * A is member of ES
 * B is member of ES
@@ -47,16 +47,17 @@ Resource Types:
 * Brokerage service (includes getting gigs, assembling the consultants, getting them approved by the client, managing the client relationship, billing, distributing the payments, etc.)
     * unit: hours
 
-Transfers:
+Exchanges:
+
 
 * A works 30 hours
-    * Event Type: Billable Work
-    * Resource Type: Software development
-    * from_agent: A
-    * to_agent: ES 
-    * context: LG project
-    * quantity: 30
-    * unit_of_quantity: hours
+    * transferType: Billable Work
+    * context: ES
+        * Resource Type: Software development
+        * from_agent: A
+        * to_agent: ES 
+        * quantity: 30
+        * unit_of_quantity: hours
     * exchange: Contribution 1
 * B works 20 hours
     * Event Type: Billable Work
