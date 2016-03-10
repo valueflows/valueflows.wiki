@@ -2,6 +2,8 @@ The following is sample data for the minimal core for simple accounting based on
 
 Two developers (Alice[A] and Ben[B]) working on a project for a client (Acme) through a network consulting company (Enspiral Services[ES]).
 
+We realize this is oversimplified for Enspiral's actual situation.
+
 - In a month, A docked 30 hours working on the LG project for Acme, and B docked 40 hours on the same project.
 - During the month, C worked 5 hours as part of ES, managing the client Acme relationship, billing, etc. (not billable to Acme). [Leaving this off the data right now, as Enspiral does not pay for this at the moment. Can add later.]
 - At the end of the month, ES invoiced the client Acme $7000 ($3000 for A's work, and $4000 for B’s work).
