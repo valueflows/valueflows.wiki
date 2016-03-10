@@ -85,61 +85,46 @@ Data in motion:
             * quantity: 7000
             * unitOfQuantity: dollars
 
-* Transfer4 (this is winging it a bit; in NRP we still have Distribution as a subclass of Transfer and it works a bit differently)
-    * transferType: Distribution
-    * ValueFlow4
-        * flowType: Give
-        * resourceType: Virtual account
-        * resource: ES virtual account
-        * fromAgent: ES
-        * toAgent: A
-        * quantity: 2400
-        * unitOfQuantity: dollars
-    * ValueFlow5
-        * flowType: Receive
-        * resourceType: Virtual account
-        * resource: A virtual account
-        * fromAgent: ES
-        * toAgent: A
-        * quantity: 2400
-        * unitOfQuantity: dollars
-    * ValueFlow6
-        * flowType: Give
-        * resourceType: Virtual account
-        * resource: ES virtual account
-        * fromAgent: ES
-        * toAgent: B
-        * quantity: 3200
-        * unitOfQuantity: dollars
-    * ValueFlow7
-        * flowType: Receive
-        * resourceType: Virtual account
-        * resource: B virtual account
-        * fromAgent: ES
-        * toAgent: B
-        * quantity: 3200
-        * unitOfQuantity: dollars
+* Distribution1 (this is winging it right now; issues will be posted)
+    * Transfer4
+        * transferType: Distribution
+        * ValueFlow4
+            * flowType: Give
+            * resourceType: Virtual account
+            * resource: ES virtual account
+            * fromAgent: ES
+            * toAgent: A
+            * quantity: 2400
+            * unitOfQuantity: dollars
+        * ValueFlow5
+            * flowType: Receive
+            * resourceType: Virtual account
+            * resource: A virtual account
+            * fromAgent: ES
+            * toAgent: A
+            * quantity: 2400
+            * unitOfQuantity: dollars
+    * Transfer5
+        * transferType: Distribution
+        * ValueFlow6
+            * flowType: Give
+            * resourceType: Virtual account
+            * resource: ES virtual account
+            * fromAgent: ES
+            * toAgent: B
+            * quantity: 3200
+            * unitOfQuantity: dollars
+        * ValueFlow7
+            * flowType: Receive
+            * resourceType: Virtual account
+            * resource: B virtual account
+            * fromAgent: ES
+            * toAgent: B
+            * quantity: 3200
+            * unitOfQuantity: dollars
+    (then the distribution also has to have a bunch of links to why it distributed this)
 
 
-
-* ES distributes $500 to CB
-    * Event Type: Distribution
-    * Resource Type: Money
-    * from_agent: ES
-    * to_agent: CB 
-    * resource: CB’s virtual account (which is increased)
-    * context: ES
-    * quantity: 500
-    * unit_of_quantity: $
-* ES disburses $6500 from its account
-    * Event Type: Cash Disbursement
-    * Resource Type: Money
-    * from_agent: ES
-    * to_agent: ES
-    * resource: ES’s virtual account (which is decreased)
-    * context: ES
-    * quantity: 6500
-    * unit_of_quantity: $
 
 
 OLD version
