@@ -124,7 +124,8 @@ Data in motion:
             * toAgent: B
             * quantity: 3200
             * unitOfQuantity: dollars
-    (then the distribution also has to have a bunch of links to why it distributed this)
+    
+(then the distribution also has to have a bunch of links to why it distributed this)
 
 
 
