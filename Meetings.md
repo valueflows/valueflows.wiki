@@ -19,8 +19,7 @@ Discussion re. the next meeting happens here: https://github.com/valueflows/valu
 ## Past
 
 ### 2016-03-27
-
-
+- [minutes](https://github.com/valueflows/valueflows/blob/master/minutes/2016-03-27-minutes.txt)
 
 ### 2016-01-03
 - [minutes](https://github.com/valueflows/valueflows/blob/master/minutes/2016-01-03%20minutes)
