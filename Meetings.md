@@ -2,28 +2,19 @@
 
 Discussion re. the next meeting happens here: https://github.com/valueflows/valueflows/issues/42
 
-*Next meeting*: 2016/01/17 20:00 UTC
+*Next meeting*: 2016/04/10 20:00 UTC
 
 *Agenda (anyone can add to it!)*:
 
-0. Update on selfdogfood efforts.
+1. Discuss breakthrough doc: https://docs.google.com/document/d/1bCunbrSmqUbfK2JLw-ND1iOeEPHU_HX_eo4juAepLyo/edit?usp=sharing
 
-1. How to work with separate repos when we need to refer to things already created in another repo (in json-ld or turtle/VOWL work)?
+2. Our relationship to w3c: Social Community Group (proposed), Social Economy Community Group
 
-2. Related possibly, how to keep our work in turtle and json-ld in sync?
+3. my.enspiral pre-work
 
-3. What can we nail down on Agent so that people like Connor can use it soon?
+4. Matt and Clive work
 
-6. Dependency graph for tasks/issues/goals and linking it to dependencies (needs) of people who offer contributing to them. Interesting proprietary webapp to visualize dependencies on tasks - https://casual.pm/
-
-    * Map tasks/issues/goals to VF vocab
-    * Track in contribution activities (sub processes?) resources used in that process / during that activity, eg. coding - computer, internet connection, physical workspace, electricity etc.
-
-7. Bridging work with https://www.w3.org/community/economy/
-
-8. Quick chat about https://ipfs.io ?
-
-9. Patchwork
+5. Agent update
 
 ## Past
 
