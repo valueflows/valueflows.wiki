@@ -2,21 +2,15 @@
 
 Discussion re. the next meeting happens here: https://github.com/valueflows/valueflows/issues/42
 
-*Next meeting*: 2016/04/10 20:00 UTC
+*Next meeting*: 2016/05/01 20:00 UTC
 
 *Agenda (anyone can add to it!)*:
 
-1. Discuss breakthrough doc: https://docs.google.com/document/d/1bCunbrSmqUbfK2JLw-ND1iOeEPHU_HX_eo4juAepLyo/edit?usp=sharing
-
-2. Our relationship to w3c: Social Community Group (proposed), Social Economy Community Group
-
-3. my.enspiral pre-work
-
-4. Matt and Clive work
-
-5. Agent update
 
 ## Past
+
+### 2016-04-10
+
 
 ### 2016-03-27
 - [minutes](https://github.com/valueflows/valueflows/blob/master/minutes/2016-03-27-minutes.txt)
