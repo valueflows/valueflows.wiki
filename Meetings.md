@@ -6,6 +6,8 @@ Discussion re. the next meeting happens here: https://github.com/valueflows/valu
 
 *Agenda (anyone can add to it!)*:
 
+* I feel like things are moving to a new level. I hope everybody understands what I mean. If not, I will explain at the meeting. What should we do to get ready for it? To rise to the occasion and the requirements?
+
 
 ## Past
 
