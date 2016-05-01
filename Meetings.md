@@ -10,7 +10,7 @@ Discussion re. the next meeting happens here: https://github.com/valueflows/valu
 * Workflow around Use Cases (concrete examples) and Requirements based on them + emphasis on [selfdogfood](https://indiewebcamp.com/selfdogfood) &mdash; elf Pavlik
 * Inviting other members of [Social Economy CG](https://www.w3.org/community/economy/) to join our meetings &mdash; elf Pavlik
 * Generally, how do we want to relate to the w3c Social Economy CG and the proposed Social CG? &mdash; Lynn
-* A chat about compromises in modeling, where do we want to draw the line?  Specific example for transfer: can the vocabulary consider the resource to be the computer itself, not explicitly the rights to this computer as a resource separate from the computer? 
+* A chat about compromises in modeling, where do we want to draw the line?  Specific example for transfer: can the vocabulary consider the resource to be the computer itself, not explicitly the rights to this computer as a resource separate from the computer?  &mdash; Lynn
 
 ## Past
 
