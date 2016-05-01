@@ -6,16 +6,14 @@ Discussion re. the next meeting happens here: https://github.com/valueflows/valu
 
 *Agenda (anyone can add to it!)*:
 
-* I feel like things are moving to a new level. I hope everybody understands what I mean. If not, I will explain at the meeting. What should we do to get ready for it? To rise to the occasion and the requirements? &mdash; Bob
-* Workflow around Use Cases (concrete examples) and Requirements based on them + emphasis on [selfdogfood](https://indiewebcamp.com/selfdogfood) &mdash; elf Pavlik
-* Inviting other members of [Social Economy CG](https://www.w3.org/community/economy/) to join our meetings &mdash; elf Pavlik
-* Generally, how do we want to relate to the w3c Social Economy CG and the proposed Social CG? &mdash; Lynn
-* A chat about compromises in modeling, where do we want to draw the line?  Specific example for transfer: can the vocabulary consider the resource to be the computer itself, not explicitly the rights to this computer as a resource separate from the computer?  &mdash; Lynn
 
 ## Past
 
-### 2016-04-10
 
+### 2016-05-01
+- [minutes](https://github.com/valueflows/valueflows/blob/master/minutes/2016-05-01%20minutes)
+
+### 2016-04-10
 
 ### 2016-03-27
 - [minutes](https://github.com/valueflows/valueflows/blob/master/minutes/2016-03-27-minutes.txt)
