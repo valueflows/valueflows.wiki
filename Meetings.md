@@ -6,7 +6,8 @@ Discussion re. the next meeting happens here: https://github.com/valueflows/valu
 
 *Agenda (anyone can add to it!)*:
 * [use YAML for all examples](https://github.com/valueflows/valueflows/issues/122) &mdash; elf Pavlik
-* 
+* JSON-LD context can handle aliases like `"name": "skos:prefLabel"`, so we don't need to redefine common terms in `vf:` namespace &mdash; elf Pavlik
+ * Library helpful in javascript https://github.com/simplerdf/simplerdf
 
 
 ## Past
