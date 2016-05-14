@@ -8,6 +8,7 @@ Discussion re. the next meeting happens here: https://github.com/valueflows/valu
 * [use YAML for all examples](https://github.com/valueflows/valueflows/issues/122) &mdash; elf Pavlik
 * What formats of output do we want to support in VF? https://github.com/valueflows/valueflows/issues/125
 * Definitions and Use Cases (see README of each repo) &mdash; elf Pavlik
+* OWL/RDFS classes &`rdf:type` (`@type` in JSON-LD) vs. SKOS topics & vf:kind/vf:variant/vf:taxon/vf:classifiedAs/???
 * JSON-LD context can handle aliases like `"name": "skos:prefLabel"`, so we don't need to redefine common terms in `vf:` namespace &mdash; elf Pavlik
  * Library helpful in javascript https://github.com/simplerdf/simplerdf
 
