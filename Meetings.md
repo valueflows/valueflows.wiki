@@ -8,7 +8,7 @@ Discussion re. the next meeting happens here: https://github.com/valueflows/valu
 
 * Workflow &mdash; elf Pavlik
  * actionable tasks vs. open discussions
- * milestones, releases and versioning (v0.1, v0.2 ... v0.45)
+ * milestones, monthly releases and versioning (v0.1, v0.2 ... v0.45)
  * bi-weekly meetings and agendas
 * Selfdogfood++ &mdash; elf Pavlik
  * VF ontology as knowledge resource
