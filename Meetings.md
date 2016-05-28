@@ -6,6 +6,18 @@ Discussion re. the next meeting happens here: https://github.com/valueflows/valu
 
 *Agenda (anyone can add to it!)*:
 
+* Workflow &mdash; elf Pavlik
+ * actionable tasks vs. open discussions
+ * milestones, releases and versioning (v0.1, v0.2 ... v0.45)
+ * bi-weekly meetings and agendas
+* Selfdogfood++ &mdash; elf Pavlik
+ * VF ontology as knowledge resource
+ * meetings as processes
+ * iterations (between versioned releases) as processes
+   * gh issues on release milestone as inputs
+ * all contributions as received services
+   * self-assigning to actionable task (gh issue) as commitment
+
 
 ## Past
 
