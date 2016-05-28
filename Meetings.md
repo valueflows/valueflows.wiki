@@ -17,6 +17,9 @@ Discussion re. the next meeting happens here: https://github.com/valueflows/valu
    * gh issues on release milestone as inputs
  * all contributions as received services
    * self-assigning to actionable task (gh issue) as commitment
+* Prototypes vs. Types &mdash; elf Pavlik
+ * example: model descriptions on https://www.nitrokey.com/#block-block-6
+ * example: https://shop.fairphone.com/fairphone/fairphone-2-tp.html#specifications
 
 
 ## Past
