@@ -20,6 +20,8 @@ Discussion re. the next meeting happens here: https://github.com/valueflows/valu
 * Prototypes vs. Types &mdash; elf Pavlik
  * example: model descriptions on https://www.nitrokey.com/#block-block-6
  * example: https://shop.fairphone.com/fairphone/fairphone-2-tp.html#specifications
+ * querying - we should create dataset from our snippets and query it with http://client.linkeddatafragments.org/
+  * see also: http://ruben.verborgh.org/blog/2015/06/09/federated-sparql-queries-in-your-browser/
 
 
 ## Past
