@@ -2,7 +2,9 @@
 
 Discussion re. the next meeting happens here: https://github.com/valueflows/valueflows/issues/42
 
-*Next meeting*:  2016-06-12 21:00 UTC 
+*Next meeting*:  2016-06-26 21:00 UTC 
+
+Agenda: (anyone can add to this!)
 
 
 ## Past
