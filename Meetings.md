@@ -10,6 +10,8 @@ Agenda: (anyone can add to this!)
     * Economic profiles for Agents. 
     * This could become the first real VF app with real users. We'll learn more from a meeting scheduled this coming Tuesday, but we want to discuss what is the simplest possible way to implement them. (P.S. not to take anything away from the Personator...)
 
+* [Lynn] What do we agree on and what do we disagree on for Process (base VF) vocab?  And what to do to get there.  (Step already agreed on - look at the Transportation examples next week.)
+
 
 ## Past
 
