@@ -2,15 +2,11 @@
 
 Discussion re. the next meeting happens here: https://github.com/valueflows/valueflows/issues/42
 
-*Next meeting*:  2016-06-26 21:00 UTC 
+*Next meeting*:  ? 21:00 UTC 
 
 Agenda: (anyone can add to this!)
 
-* I [Bob] want to discuss how to implement [the first steps in the Mutual Aid Network resource flow mapping project](https://github.com/valueflows/valueflows/issues/135):
-    * Economic profiles for Agents. 
-    * This could become the first real VF app with real users. We'll learn more from a meeting scheduled this coming Tuesday, but we want to discuss what is the simplest possible way to implement them. (P.S. not to take anything away from the Personator...)
 
-* [Lynn] What do we agree on and what do we disagree on for Process (base VF) vocab?  And what to do to get there.  (Step already agreed on - look at the Transportation examples next week.)
 
 
 ## Past
