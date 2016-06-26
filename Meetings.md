@@ -6,6 +6,10 @@ Discussion re. the next meeting happens here: https://github.com/valueflows/valu
 
 Agenda: (anyone can add to this!)
 
+* I [Bob] want to discuss how to implement [the first steps in the Mutual Aid Network resource flow mapping project](https://github.com/valueflows/valueflows/issues/135):
+    * Economic profiles for Agents. 
+    * This could become the first real VF app with real users. We'll learn more from a meeting scheduled this coming Tuesday, but we want to discuss what is the simplest possible way to implement them.
+
 
 ## Past
 
