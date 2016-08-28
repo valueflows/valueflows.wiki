@@ -9,3 +9,8 @@
 | rdfs:comment | An Agent is an entity that has agency in the social or economic realm.  This could be a person, organization, group, network, etc. |
 | rdfs:domain (properties) | vf:name, vf:url, vf:image, vf:note |
 | owl:equivalentClass | foaf:Agent |
+
+<table>
+<tr><td>rdf:type</td><td>owl:Class</td></tr>
+<tr><td>rdf:type</td><td>owl:Class</td></tr>
+</table>
