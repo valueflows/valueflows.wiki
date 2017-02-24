@@ -10,3 +10,4 @@ Vocab | Description | Relevance
 [Org](http://www.w3.org/TR/vocab-org/#overview-of-ontology) | Organizational structures | Folds in with FOAF, lots of organizational detail in a standard business context
 [Prov](http://www.w3.org/TR/2013/REC-prov-dm-20130430/) | entities, activities, and people involved in producing a piece of data or thing, which can be used to form assessments about its quality, reliability or trustworthiness |
 [Good Relations](http://www.heppnetz.de/ontologies/goodrelations/v1#uml) | publishing all of the details of your products and services | Well thought out model, but very traditional business-oriented
+[Cognitive Characteristics](http://smiy.sourceforge.net/cco/spec/cognitivecharacteristics.html) | describing cognitive pattern within contexts, their temporal dynamics and their origins | 
