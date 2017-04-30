@@ -11,6 +11,9 @@ Agenda: (anyone can add to this!)
 
 ## Past
 
+### 2017-04-30
+- [minutes](https://github.com/valueflows/valueflows/blob/master/minutes/2017-04-30-minutes.md)
+
 ### 2016-06-26
 - [minutes](https://github.com/valueflows/valueflows/blob/master/minutes/2016-06-26%20minutes)
 
