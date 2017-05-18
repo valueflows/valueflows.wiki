@@ -2,7 +2,7 @@
 
 Discussion re. the next meeting happens here: https://github.com/valueflows/valueflows/issues/42
 
-*Next meeting*:  May 14 20:00 UTC 
+*Next meeting*:  May 21 20:00 UTC 
 
 Agenda: (anyone can add to this!)
 
