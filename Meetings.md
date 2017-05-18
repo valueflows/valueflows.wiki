@@ -5,7 +5,7 @@ Discussion re. the next meeting happens here: https://github.com/valueflows/valu
 *Next meeting*:  May 21 20:00 UTC 
 
 Agenda: (anyone can add to this!)
-
+* What should our next release include?
 
 
 
