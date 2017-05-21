@@ -8,6 +8,7 @@ Agenda: (anyone can add to this!)
 * A short informal get-acquainted so we get to know Kalin and he gets to know us better :)
 * What should our next release include?
 * Person App: make any sense? any interest here (& timing)? https://github.com/valueflows/valueflows/issues/225
+* Make gitter chat not private? (Jon request)
 
 
 
