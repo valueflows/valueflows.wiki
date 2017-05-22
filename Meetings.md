@@ -2,17 +2,13 @@
 
 Discussion re. the next meeting happens here: https://github.com/valueflows/valueflows/issues/42
 
-*Next meeting*:  May 21 20:00 UTC 
-
-Agenda: (anyone can add to this!)
-* A short informal get-acquainted so we get to know Kalin and he gets to know us better :)
-* What should our next release include?
-* Person App: make any sense? any interest here (& timing)? https://github.com/valueflows/valueflows/issues/225
-* Make gitter chat not private? (Jon request)
-
+*Next meeting*:  June 4 20:00 UTC (?? date and time to be verified, will try to find better time)
 
 
 ## Past
+
+### 2017-05-21
+- [minutes](https://github.com/valueflows/valueflows/blob/master/minutes/2017-05-21-minutes.tx
 
 ### 2017-04-30
 - [minutes](https://github.com/valueflows/valueflows/blob/master/minutes/2017-04-30-minutes.md)
