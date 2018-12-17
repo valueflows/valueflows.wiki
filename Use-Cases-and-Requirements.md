@@ -18,7 +18,7 @@ Out in the wild: https://fairbnb.coop/
 
 Alice runs an organic farm and offers people to stay there for periods of time in exchange for work. One of the common exchanges: 20h of work for 1 week of accommodation + two meals a day 
 
-Out in the wild: http://wwoof.net/ | https://www.workaway.info/ | https://www.helpx.net/
+Out in the wild: http://wwoof.net/ | https://www.workaway.info/ | https://www.helpx.net/ | https://www.worldpackers.com/
 
 
 ## Requirements
