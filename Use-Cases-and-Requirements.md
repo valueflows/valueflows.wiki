@@ -14,6 +14,13 @@ Bob provides accommodation to other people in his house with 3 rooms. He has a s
 
 Out in the wild: https://fairbnb.coop/
 
+# Work exchange
+
+Alice runs an organic farm and offers people to stay there for periods of time in exchange for work. One of the common exchanges: 20h of work for 1 week of accommodation + two meals a day 
+
+Out in the wild: http://wwoof.net/ | https://www.workaway.info/ | https://www.helpx.net/
+
+
 ## Requirements
 
 ### Agent can create any number of Proposals for the same Intent
