@@ -20,7 +20,7 @@ Bumblebee offers membership program and publishes additional Proposals exclusive
 * 1L of apple juice in exchange for 10 Faircoins (everyone)
 * 1L of apple juice in exchange for 8 Faircoins (members only)
 
-See also: [I#9](https://github.com/valueflows/intent/issues/9)
+See also: [I#309](https://github.com/valueflows/intent/issues/9)
 
 # Work exchange
 
