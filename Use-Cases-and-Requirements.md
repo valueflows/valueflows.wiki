@@ -20,7 +20,7 @@ Out in the wild: https://fairbnb.coop/
 
 Having existing Intents that represent current plan of an agent, for each of those intents they can create any number of Proposals. Whenever agent stays open to enter in exchange agreements, they can even create proposal for each combination of pairs where one intent references them as *provider* and other as *recipient*.
 
-Related requirements: [R: Agent can reference from any Proposal specific Intents in their plan](https://github.com/valueflows/valueflows/wiki/Use-Cases-and-Requirements/_edit#agent-can-reference-from-any-proposal-specific-intents-in-their-plan_
+Related requirements: [R: Agent can reference from any Proposal specific Intents in their plan](https://github.com/valueflows/valueflows/wiki/Use-Cases-and-Requirements/_edit#agent-can-reference-from-any-proposal-specific-intents-in-their-plan)
 
 Use cases: [UC: Exchanging work and usage for apple juice](https://github.com/valueflows/valueflows/wiki/Use-Cases-and-Requirements#exchanging-work-and-usage-for-apple-juice)
 
