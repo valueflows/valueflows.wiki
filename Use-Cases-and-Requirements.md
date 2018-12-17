@@ -18,9 +18,15 @@ Out in the wild: https://fairbnb.coop/
 
 ### Agent can create any number of Proposals for the same Intent
 
+Having existing Intents that represent current plan of an agent, for each of those intents they can create any number of Proposals. Whenever agent stays open to enter in exchange agreements, they can even create proposal for each combination of pairs where one intent references them as *provider* and other as *recipient*.
+
+Related requirements: [R: Agent can reference from any Proposal specific Intents in their plan](https://github.com/valueflows/valueflows/wiki/Use-Cases-and-Requirements/_edit#agent-can-reference-from-any-proposal-specific-intents-in-their-plan_
+
+Use cases: [UC: Exchanging work and usage for apple juice](https://github.com/valueflows/valueflows/wiki/Use-Cases-and-Requirements#exchanging-work-and-usage-for-apple-juice)
+
 ### Agent can clearly track Commitments satisfying an Intent
 
-Use cases: [UC: Hospitality exchange](https://github.com/valueflows/valueflows/wiki/_new#hospitality-exchange)
+Use cases: [UC: Hospitality exchange](https://github.com/valueflows/valueflows/wiki/Use-Cases-and-Requirements#hospitality-exchange)
 
 ### Agent can specify *optimal*, *minimum* and *maximum* quantity in any Intent
 
@@ -28,10 +34,10 @@ Use cases: [UC: Hospitality exchange](https://github.com/valueflows/valueflows/w
 
 Agent who has existing plan, expressed through *intents* with specific quantities. Can reference those intents directly from proposals.
 
-Use cases: [UC: Hospitality exchange](https://github.com/valueflows/valueflows/wiki/_new#hospitality-exchange)
+Use cases: [UC: Hospitality exchange](https://github.com/valueflows/valueflows/wiki/Use-Cases-and-Requirements#hospitality-exchange)
 
 See also: [Issue#118](https://github.com/valueflows/valueflows/issues/118)
 
 ### Agents can include Reciprocity Ratios in Exchange Agreements
 
-Based on [UC: Exchanging work and usage for apple juice](https://github.com/valueflows/valueflows/wiki/_new#exchanging-work-and-usage-for-apple-juice). Exchange Agreement needs to include ratios between pairs of mutually reciprocal flows.
+Based on [UC: Exchanging work and usage for apple juice](https://github.com/valueflows/valueflows/wiki/Use-Cases-and-Requirements#exchanging-work-and-usage-for-apple-juice). Exchange Agreement needs to include ratios between pairs of mutually reciprocal flows.
