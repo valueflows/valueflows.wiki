@@ -14,6 +14,14 @@ Bob provides accommodation to other people in his house with 3 rooms. He has a s
 
 Out in the wild: https://fairbnb.coop/
 
+### Food Coop
+
+Bumblebee offers membership program and publishes additional Proposals exclusively for the members. For example:
+* 1L of apple juice in exchange for 10 Faircoins (everyone)
+* 1L of apple juice in exchange for 8 Faircoins (members only)
+
+See also: [I#9](https://github.com/valueflows/intent/issues/9)
+
 # Work exchange
 
 Alice runs an organic farm and offers people to stay there for periods of time in exchange for work. One of the common exchanges: 20h of work for 1 week of accommodation + two meals a day 
@@ -47,4 +55,12 @@ See also: [Issue#118](https://github.com/valueflows/valueflows/issues/118)
 
 ### Agents can include Reciprocity Ratios in Exchange Agreements
 
-Based on [UC: Exchanging work and usage for apple juice](https://github.com/valueflows/valueflows/wiki/Use-Cases-and-Requirements#exchanging-work-and-usage-for-apple-juice). Exchange Agreement needs to include ratios between pairs of mutually reciprocal flows.
+Exchange Agreement needs to include ratios between pairs of mutually reciprocal flows.
+
+Use cases: [UC: Exchanging work and usage for apple juice](https://github.com/valueflows/valueflows/wiki/Use-Cases-and-Requirements#exchanging-work-and-usage-for-apple-juice)
+
+### Agents can specify audience for any Proposal
+
+Any proposal can specify intended audience. Sometimes that audience only can see that proposal, usually only agents in that audience can respond to it.
+
+Use cases: [UC: Hospitality exchange](https://github.com/valueflows/valueflows/wiki/Use-Cases-and-Requirements#food-coop)
