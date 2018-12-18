@@ -22,11 +22,16 @@ Bumblebee offers membership program and publishes additional Proposals exclusive
 
 See also: [I#309](https://github.com/valueflows/intent/issues/9)
 
-# Work exchange
+### Work exchange
 
 Alice runs an organic farm and offers people to stay there for periods of time in exchange for work. One of the common exchanges: 20h of work for 1 week of accommodation + two meals a day 
 
 Out in the wild: http://wwoof.net/ | https://www.workaway.info/ | https://www.helpx.net/ | https://www.worldpackers.com/
+
+### Horizontal bio-regional coordination
+
+Food growers, processors and distributors in certain region perform survey among local population. Based on that they coordinate their production plans for next year. CSA, Food Coops and Farmer's market all participate, even though they have different way of establishing relationships with consumers. Since part of the food gets imported as well as exported, they also coordinate with other bio-regions. 
+
 
 
 ## Requirements
