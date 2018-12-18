@@ -64,3 +64,5 @@ Use cases: [UC: Exchanging work and usage for apple juice](https://github.com/va
 Any proposal can specify intended audience. Sometimes that audience only can see that proposal, usually only agents in that audience can respond to it.
 
 Use cases: [UC: Hospitality exchange](https://github.com/valueflows/valueflows/wiki/Use-Cases-and-Requirements#food-coop)
+
+See also: [I#374](https://github.com/valueflows/valueflows/issues/374)
