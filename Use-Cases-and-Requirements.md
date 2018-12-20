@@ -62,23 +62,68 @@ Some products use reusable packaging, other ones disposable which requires recyc
 #### relocation
 
 ##### non serial
+
 Alice transports 100kg of her apples between two different places.
 
+##### packaged
+
+Alice packages 100kg of apples in a bag (with tracking number she created), moves it to another place and unpacks it
+
 ##### serial
+
 Alice transports a one of cider presses (with serial number) between two different places.
 
 #### pick-up
 
+##### non serial
+
 Bob receives 100kg of apples from Alice and he picks them up himself.
+
+##### packaged
+
+Alice packages 100kg of apples in a bag
+1. with tracking number she created
+2. with tracking number Bob created
+
+Bob picks up that bag, transports it to his place and unpacks there.
+
+
+
+##### serial
+
+Bob picks up one of Alice's cider presses (with serial number) and takes to his place.
 
 #### delivery
 
+##### non serial
+
 Alice provides 100kg of apples to Bob and she delivers them herself.
+
+##### packaged
+
+Alice packages 100kg of apples in a bag
+1. with tracking number she created
+2. with tracking number Bob created
+
+she transports it to Bob's place and Bob unpacks it there.
+
+##### serial
+
+Alice delivers one of her cider presses (with serial number) to Bob's place.
 
 #### shipping
 
+##### non serial
+
 Bob receives 100kg of apples from Alice and Claudia transports them.
 
+##### packaged
+
+Alice packages 100kg of apples in a bag (with tracking number Claudia created). Claudia transports that bag to Bob's place. Bob unpacks it there.
+
+##### serial
+
+Claudia picks up one of Alice's cider presses (with serial number) and delivers it to Bob's place.
 
 ## Requirements
 
