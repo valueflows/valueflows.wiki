@@ -28,6 +28,22 @@ Alice runs an organic farm and offers people to stay there for periods of time i
 
 Out in the wild: http://wwoof.net/ | https://www.workaway.info/ | https://www.helpx.net/ | https://www.worldpackers.com/
 
+### Apple cider
+
+Small food processing coop provides various products and services to local community:
+* apple cider ready for consumption, both in small bottles and bulk containers
+* pressing consumers apples and packaging cider
+* usage of pressing equipment
+* pressing training
+
+They practice various ways to reach an agreement, providing any of above in exchange for:
+* work
+* transportation services
+* apples
+* bottles
+
+Depending on production they also donate different quantities of cider each month to local social impact organizations.
+
 ### Horizontal bio-regional coordination
 
 Food growers, processors and distributors in certain region perform survey among local population. Based on that they coordinate their production plans for next year. CSA, Food Coops and Farmer's market all participate, even though they have different way of establishing relationships with consumers. Since part of the food gets imported as well as exported, they also coordinate with other bio-regions. 
