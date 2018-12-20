@@ -57,6 +57,29 @@ Some products use reusable packaging, other ones disposable which requires recyc
 * distributors use paper bags which consumers burn and compost themselves
 * processors and distributors use stainless steels containers to transport products in bulk, consumers bring their own different kinds of containers to pick up small quantities from distributors. Those stainless steel containers need to get washed and require keeping track of how many stay clean, how many occupied and how many needs to get washed.
 
+### Transportation
+
+#### relocation
+
+##### non serial
+Alice transports 100kg of her apples between two different places.
+
+##### serial
+Alice transports a one of cider presses (with serial number) between two different places.
+
+#### pick-up
+
+Bob receives 100kg of apples from Alice and he picks them up himself.
+
+#### delivery
+
+Alice provides 100kg of apples to Bob and she delivers them herself.
+
+#### shipping
+
+Bob receives 100kg of apples from Alice and Claudia transports them.
+
+
 ## Requirements
 
 ### Agent can create any number of Proposals for the same Intent
