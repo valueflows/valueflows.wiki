@@ -6,12 +6,6 @@ Bob provides accommodation to other people in his house with 3 rooms. He has a s
 
 Out in the wild: https://fairbnb.coop/
 
-### Food Coop
-
-Bumblebee offers membership program and publishes additional Proposals exclusively for the members. For example:
-* 1L of apple juice in exchange for 10 Faircoins (everyone)
-* 1L of apple juice in exchange for 8 Faircoins (members only)
-
 See also: [I#309](https://github.com/valueflows/valueflows/issues/309)
 
 ### Work exchange
@@ -42,6 +36,12 @@ Depending on production they also donate different quantities of cider each mont
 Alice *provides* 3 hours of her work and 2 hours of usage on some equipment, in exchange Bob *provides* 20L of apple cider. Applied exchange rates:
 * cider 5L / work 1h
 * cider 2.5L / usage 1h
+
+#### Member only proposals
+
+They have membership program and publish additional Proposals exclusively for the members. For example:
+* 1L of apple cider in exchange for 10 Faircoins (everyone)
+* 1L of apple cider in exchange for 8 Faircoins (members only)
 
 See also: [PR#301](https://github.com/valueflows/valueflows/pull/301)
 
