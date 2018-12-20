@@ -1,13 +1,5 @@
 ## Use Cases
 
-### Exchanging work and usage for apple juice
-
-Alice *provides* 3 hours of her work and 2 hours of usage on some equipment, in exchange Bob *provides* 20L of apple juice. Applied exchange rates:
-* juice 5L / work 1h
-* juice 2.5L / usage 1h
-
-See also: [PR#301](https://github.com/valueflows/valueflows/pull/301)
-
 ### Hospitality exchange
 
 Bob provides accommodation to other people in his house with 3 rooms. He has a schedule which keeps track of availability for each room. People who consider using those rooms, can see the availability. At the same time the can not see who in particular occupies which room at which time, only Bob can see that.
@@ -20,7 +12,7 @@ Bumblebee offers membership program and publishes additional Proposals exclusive
 * 1L of apple juice in exchange for 10 Faircoins (everyone)
 * 1L of apple juice in exchange for 8 Faircoins (members only)
 
-See also: [I#309](https://github.com/valueflows/intent/issues/9)
+See also: [I#309](https://github.com/valueflows/valueflows/issues/309)
 
 ### Work exchange
 
@@ -43,6 +35,15 @@ They practice various ways to reach an agreement, providing any of above in exch
 * bottles
 
 Depending on production they also donate different quantities of cider each month to local social impact organizations.
+
+
+#### Exchanging work and usage for apple cider
+
+Alice *provides* 3 hours of her work and 2 hours of usage on some equipment, in exchange Bob *provides* 20L of apple cider. Applied exchange rates:
+* cider 5L / work 1h
+* cider 2.5L / usage 1h
+
+See also: [PR#301](https://github.com/valueflows/valueflows/pull/301)
 
 ### Horizontal bio-regional coordination
 
