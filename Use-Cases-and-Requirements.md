@@ -57,6 +57,10 @@ Some products use reusable packaging, other ones disposable which requires recyc
 * distributors use paper bags which consumers burn and compost themselves
 * processors and distributors use stainless steels containers to transport products in bulk, consumers bring their own different kinds of containers to pick up small quantities from distributors. Those stainless steel containers need to get washed and require keeping track of how many stay clean, how many occupied and how many needs to get washed.
 
+### Nomadic bee keeper
+
+Bob specializes in bee keeping and he offers harvesting of other people's hives. He asks for 10% of the harvested honey in exchange for his service.
+
 ### Transportation
 
 #### relocation
