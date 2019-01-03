@@ -136,6 +136,8 @@ Claudia picks up one of Alice's cider presses (with serial number) and delivers 
 * Often Alice agrees that Bob (or one of 8 other people) can use the studio she controls on specific times.
 * Sometimes Alice has to agree with Bob or Claudia that she will use one of the studios they control on specific time. For example when she already agreed that someone else will use studio that she controls at that specific time.
 
+Out in the wild: https://www.studiotime.io/
+
 ## Requirements
 
 ### Agent can create any number of Proposals for the same Intent
