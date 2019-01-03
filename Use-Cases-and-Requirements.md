@@ -129,6 +129,13 @@ Alice packages 100kg of apples in a bag (with tracking number Claudia created). 
 
 Claudia picks up one of Alice's cider presses (with serial number) and delivers it to Bob's place.
 
+### Independent, shared therapy studios
+
+10 people use 3 different therapy studios, 3 of those people: Alice, Bob and Claudia each stay in control of one of those studios. Usage scenarios include
+* Alice uses studio she controls whenever she needs.
+* Often Alice agrees that Bob (or one of 8 other people) can use the studio she controls on specific times.
+* Sometimes Alice has to agree with Bob or Claudia that she will use one of the studios they control on specific time. For example when she already agreed that someone else will use studio that she controls at that specific time.
+
 ## Requirements
 
 ### Agent can create any number of Proposals for the same Intent
