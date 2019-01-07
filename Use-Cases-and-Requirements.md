@@ -91,8 +91,6 @@ Alice packages 100kg of apples in a bag
 
 Bob picks up that bag, transports it to his place and unpacks there.
 
-
-
 ##### serial
 
 Bob picks up one of Alice's cider presses (with serial number) and takes to his place.
@@ -143,6 +141,15 @@ Claudia picks up 70kg of apples from Alice and 40kg of apples from Bob, then she
 * Sometimes Alice has to agree with Bob or Claudia that she will use one of the studios they control on specific time. For example when she already agreed that someone else will use studio that she controls at that specific time.
 
 Out in the wild: https://www.studiotime.io/
+
+### Mixed currency exchanges
+
+People using LETS (mutual credit) called Ollines in [Tepoztlán](https://en.wikipedia.org/wiki/Tepoztl%C3%A1n) sometimes offer product in exchange for some MXN and some Ollines. For example
+
+* 500g of 100% chocolate for 80 MXN + 20 Ollines
+* 1kg of coffee for 100 MXN + 30 Ollines
+
+See also: [I#384](https://github.com/valueflows/valueflows/pull/384#issuecomment-451689609)
 
 ## Requirements
 
