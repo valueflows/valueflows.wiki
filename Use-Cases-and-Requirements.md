@@ -151,6 +151,12 @@ People using LETS (mutual credit) called Ollines in [Tepoztlán](https://en.wiki
 
 See also: [I#384](https://github.com/valueflows/valueflows/pull/384#issuecomment-451689609)
 
+### Pick-up truck distributing farmers product
+
+Small pick-up truck loads boxes of products from different farmers. Then it drives around and distributes them to consumers. Consumers haven't per-ordered food and the driver makes agreements with them on spot based on Proposals each of the farmers provided. Driver offers distribution to farmers as service under independent agreement with each farmer, ownership of products goes directly from producer to consumer.
+
+Related UC: [Nomadic bee keeper](https://github.com/valueflows/valueflows/wiki/Use-Cases-and-Requirements#nomadic-bee-keeper)
+
 ## Requirements
 
 ### Agent can create any number of Proposals for the same Intent
