@@ -157,6 +157,11 @@ Small pick-up truck loads boxes of products from different farmers. Then it driv
 
 Related UC: [Nomadic bee keeper](https://github.com/valueflows/valueflows/wiki/Use-Cases-and-Requirements#nomadic-bee-keeper)
 
+### Shared tools
+
+Local community maintains a shed where they keep shared tools. They maintain each category of tools as one resource with certain number of items in it. People can use those tools, for example:
+* Use 5 electric drills (out of 23 in total) for 3 hours
+
 ## Requirements
 
 ### Agent can create any number of Proposals for the same Intent
