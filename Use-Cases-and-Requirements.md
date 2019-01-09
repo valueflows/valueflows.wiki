@@ -133,6 +133,12 @@ Claudia picks up one of Alice's cider presses (with serial number) and delivers 
 
 Claudia picks up 70kg of apples from Alice and 40kg of apples from Bob, then she drops off in two different places that 70kg of apples for Alice and that 40kg of apples for Bob.
 
+#### passenger
+
+##### rideshare
+
+Alice picks up Bob in one place and drops off in another.
+
 ### Independent, shared therapy studios
 
 10 people use 3 different therapy studios, 3 of those people: Alice, Bob and Claudia each stay in control of one of those studios. Usage scenarios include
