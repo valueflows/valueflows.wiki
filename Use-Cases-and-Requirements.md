@@ -168,6 +168,12 @@ Related UC: [Nomadic bee keeper](https://github.com/valueflows/valueflows/wiki/U
 Local community maintains a shed where they keep shared tools. They maintain each category of tools as one resource with certain number of items in it. People can use those tools, for example:
 * Use 5 electric drills (out of 23 in total) for 3 hours
 
+### Citations and value flows
+
+In an open value network, where income is paid according to contribution, often the value flow is traversed, and all the contributions calculated according to agreed upon formulas for splitting up income.  For that to happen, all events need to record the observed data needed for those calculations.  For a citation, someone producing a material resource would cite the design of that material resource.
+
+But there needs to be a way to value that citation.  In this case, the agent citing a resource records the percentage of use value they think that resource provided for the process being worked on.  
+
 ## Requirements
 
 ### Agent can create any number of Proposals for the same Intent
