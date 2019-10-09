@@ -23,6 +23,7 @@ Each Event has an Action, which might be:
 * **Consume**: the Resource goes into the Process and is gone from its previous existence.
 * **Cite**: the Resource was used by the Process as a design or idea but the Resource itself is not affected, except that it becomes more valuable the more it is cited.
 * **Work**: the deployment of human labor power, which may have some additional properties such as skill or experience.
+* **Produce**: the Resource was created by the Process.
 
 In the cartoon,
 * the 3D Printer was used
