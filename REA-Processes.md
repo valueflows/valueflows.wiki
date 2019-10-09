@@ -22,7 +22,7 @@ Each Event has an Action, which might be:
 * **Use**: the Resource is used by the Process, but after the Process, it is ready for its next Use. The Resource might be affected by the Process, but still exists. The Resource might suffer some wear and tear, or in the case of an agricultural field, might be degraded or even improved in the Process (such as by adding some compost).
 * **Consume**: the Resource goes into the Process and is gone from its previous existence.
 * **Cite**: the Resource was used by the Process as a design or idea but the Resource itself is not affected, except that it becomes more valuable the more it is cited.
-* **Work**: the deployment of human labor power, which may have some additional properties such as skill or experience.
+* **Work**: a human deployed some of their labor power, which may have some additional properties such as skill or experience.
 * **Produce**: the Resource was created by the Process.
 
 In the cartoon,
