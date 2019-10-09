@@ -1,4 +1,4 @@
-The usual intro to REA focuses on the Exchange pattern, where two Agents trade Resources with each other.
+[The usual intro to REA](https://en.wikipedia.org/wiki/Resources,_events,_agents_(accounting_model)) focuses on the Exchange pattern, where two Agents trade Resources with each other.
 
 But there is another REA pattern, which [ValueFlows calls Process](https://valueflo.ws/introduction/processes.html) 
 and which might be called Conversion or Transformation in other REA references.
