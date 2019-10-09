@@ -33,3 +33,9 @@ In the cartoon,
 * the work of operating the 3D Printer required some training and experience.
 
 Here you can see [screenprints from the real Sensorica Process in context](https://speakerdeck.com/mikorizal/nrp-round-trip).
+
+There are other Process patterns, for example where the same resource goes into and comes out of a Process.  This could happen when something is repaired or created in stages; or when something is transported.  Some additional Event Actions:
+* **Accept** and **Modify**
+* **Pickup** and **Dropoff**
+
+Here is a [story about pie](http://mikorizal.org/ValueFlows-Story.pdf) (yum!) that gives a longer and more complete example, including doing, planning, and a recipe.  It also includes Exchanges and Processes.
